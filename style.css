@@ -1,0 +1,146 @@
+/* Reset de Estilos Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f7f9fa;
+}
+
+/* Container de Alinhamento */
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho Escolar */
+.school-header {
+    background-color: #1a252f;
+    color: #ffffff;
+    padding: 10px 0;
+    font-size: 0.85rem;
+    border-bottom: 2px solid #34495e;
+}
+
+.school-header .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Menu do Portal */
+.main-nav {
+    background-color: #ffffff;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.main-nav .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #e74c3c;
+    letter-spacing: -1px;
+}
+
+/* Estrutura da Notícia */
+.news-article {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    margin-bottom: 40px;
+}
+
+.article-title {
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.article-subtitle {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+/* Metadados */
+.article-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+    color: #95a5a6;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ecf0f1;
+    margin-bottom: 25px;
+}
+
+.article-meta strong {
+    color: #2c3e50;
+}
+
+/* Imagem Responsiva */
+.image-container {
+    width: 100%;
+    margin-bottom: 25px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Corpo do Texto */
+.article-content p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-align: justify;
+    color: #2c3e50;
+}
+
+/* Rodapé */
+.main-footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #2c3e50;
+    color: #bdc3c7;
+    font-size: 0.9rem;
+}
+
+/* Responsividade para Telas Menores (Smartphones) */
+@media (max-width: 600px) {
+    .school-header .container {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .news-article {
+        padding: 15px;
+    }
+
+    .article-title {
+        font-size: 1.6rem;
+    }
+
+    .article-subtitle {
+        font-size: 1rem;
+    }
+
+    .article-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
